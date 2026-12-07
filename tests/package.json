@@ -1,0 +1,6 @@
+{
+  "name": "@tubemind/tests",
+  "private": true,
+  "type": "module",
+  "dependencies": { "@tubemind/shared": "workspace:*" }
+}
